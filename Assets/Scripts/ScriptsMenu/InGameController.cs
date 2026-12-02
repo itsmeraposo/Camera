@@ -12,6 +12,9 @@ public class InGameController : MonoBehaviour
     [Header("Botão Continuar")]
     public Button botaoContinuar;
 
+    [Header("Botão Recomeçar (opcional até ser criado na cena)")]
+    public Button botaoRecomecar;
+
     [Header("UI HUD")]
     public GameObject healthBarUI;
     public GameObject staminaBarUI;
@@ -33,6 +36,12 @@ public class InGameController : MonoBehaviour
         {
             botaoContinuar.onClick.RemoveAllListeners();
             botaoContinuar.onClick.AddListener(Pause);
+        }
+
+        if (botaoRecomecar != null)
+        {
+            botaoRecomecar.onClick.RemoveAllListeners();
+            botaoRecomecar.onClick.AddListener(Recomecar);
         }
     }
 
@@ -95,6 +104,17 @@ public class InGameController : MonoBehaviour
 
         LockCursor();
         InputSystem.ResetHaptics();
+    }
+
+    // 🔥 BOTÃO RECOMEÇAR (reinicia a fase atual, igual ao da tela de derrota)
+    public void Recomecar()
+    {
+        if (audioController != null)
+            audioController.TocarEfeito(6); // Confirmação
+
+        Time.timeScale = 1f;
+        UnlockCursor();
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     // 🔥 BOTÃO VOLTAR AO MENU PRINCIPAL
