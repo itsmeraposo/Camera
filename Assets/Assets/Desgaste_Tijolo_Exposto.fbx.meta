@@ -1,9 +1,34 @@
 fileFormatVersion: 2
-guid: fb7bba3997d1b77478dd60be997eb474
+guid: 65e3eb886692dc640a5bce377efe8354
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Argamassa
+    second: {fileID: 2100000, guid: 84377a608416d5e47bb4ac3932acec21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Reboco
+    second: {fileID: 2100000, guid: 96376ebe1fcb83a4c8400d124de24cd9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tijolo
+    second: {fileID: 2100000, guid: cd3efe4e083cb604c9ed533465f458e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tijolo_Escuro
+    second: {fileID: 2100000, guid: e8ba009fbe72ba947a89187ac119da7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tinta
+    second: {fileID: 2100000, guid: efb042d874c70f34da9e618fcda59689, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

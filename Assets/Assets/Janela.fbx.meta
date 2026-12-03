@@ -1,9 +1,24 @@
 fileFormatVersion: 2
-guid: 4627d2d5e75ad4347836970f094bdb4f
+guid: d8956a6c2de277841a888b5bfa715a25
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dbl_window2.dxf_001
+    second: {fileID: 2100000, guid: 96dcb50498613fd439bc2d6cfe330650, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dbl_window2.dxf_002
+    second: {fileID: 2100000, guid: 96dcb50498613fd439bc2d6cfe330650, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dbl_window2.dxf_003
+    second: {fileID: 2100000, guid: 96dcb50498613fd439bc2d6cfe330650, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
